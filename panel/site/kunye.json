@@ -1,8 +1,8 @@
 {
   "ad": "Yağmur Ekin",
-  "unvan": "",
-  "linkedin": "",
+  "unvan": "Bilgisayar mühendisi",
+  "linkedin": "https://www.linkedin.com/in/ya%C4%9Fmur-ekin-6390b2311",
   "github": "https://github.com/yagmurekinn/istanbul-mobilite-veri-platformu",
-  "hata": "",
-  "karar": ""
+  "hata": "Günlük yolculuk modeli hata vermeden yolcu kolonunu topluyordu. Denetim sayıların tutmadığını gösterdi, yolculuk kolonuyla düzelttim.",
+  "karar": "Kaynak cevap vermeyince eksik veriyle rapor kurmak yerine zinciri durdurdum, çünkü yanlış sayı yayınlamak geç yayınlamaktan daha kötü. Sonra yalnızca inmeyen sayfayı yeniden çalıştırdım."
 }
